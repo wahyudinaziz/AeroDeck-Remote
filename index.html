@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AeroDeck Remote – AeroDeck Remote</title>
+<meta name="description" content="AeroDeck Remote: AeroDeck Remote">
+<link rel="icon" href="assets/logo.png">
+<style>
+:root{--bg:#0b0e1a;--sf:#141a2e;--sf2:#1c2440;--ac:#4d9bff;--tx:#e8ecf7;--mut:#9aa6c4;--am:#ffb020}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--ac)}
+header{position:sticky;top:0;z-index:5;background:rgba(11,14,26,.92);backdrop-filter:blur(8px);border-bottom:1px solid #222a47}
+.bar{max-width:860px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--tx);text-decoration:none}
+.brand img{width:34px;height:34px}
+nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+nav a{padding:6px 12px;border-radius:10px;color:var(--mut);text-decoration:none;font-size:14px}
+nav a.on,nav a:hover{background:var(--sf2);color:var(--tx)}
+nav a div{display:inline}
+.lang{border:1px solid #2b3560;background:var(--sf);color:var(--tx);border-radius:10px;padding:6px 12px;cursor:pointer;font-size:14px}
+main{max-width:860px;margin:0 auto;padding:28px 16px 64px}
+h1{font-size:30px;margin:8px 0 6px}
+h2{font-size:20px;margin:0 0 8px}
+.lead{color:var(--mut);margin:0 0 24px}
+.card{background:var(--sf);border:1px solid #222a47;border-radius:16px;padding:18px 20px;margin:0 0 14px}
+.card ol,.card ul{margin:6px 0 0;padding-left:22px}
+.card li{margin:5px 0}
+.badge{display:inline-block;margin-left:8px;font-size:11px;font-weight:700;color:var(--am);border:1px solid rgba(255,176,32,.6);background:rgba(255,176,32,.12);padding:1px 8px;border-radius:8px;vertical-align:middle}
+details.card summary{cursor:pointer;font-weight:600;font-size:17px}
+details.card[open] summary{margin-bottom:8px}
+.hero{text-align:center;padding:24px 0 8px}
+.hero img{width:132px;height:132px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:20px}
+.grid a{display:block;text-decoration:none;color:var(--tx)}
+.grid .card{height:100%;margin:0}
+.grid .card p{color:var(--mut);margin:4px 0 0;font-size:14.5px}
+footer{max-width:860px;margin:0 auto;padding:20px 16px 40px;color:var(--mut);font-size:13.5px;border-top:1px solid #222a47}
+[data-l]{display:none}
+html[data-lang=ms] [data-l=ms],html[data-lang=en] [data-l=en]{display:block}
+html[data-lang=ms] nav [data-l=ms],html[data-lang=en] nav [data-l=en],
+html[data-lang=ms] .lang [data-l=ms],html[data-lang=en] .lang [data-l=en],
+html[data-lang=ms] h1 [data-l=ms],html[data-lang=en] h1 [data-l=en]{display:inline}
+</style>
+<script>
+(function(){var l=localStorage.getItem('lang');
+if(!l){l=(navigator.language||'ms').toLowerCase().indexOf('ms')===0?'ms':(navigator.language||'').toLowerCase().indexOf('en')===0?'en':'ms'}
+document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l;})();
+function toggleLang(){var h=document.documentElement,l=h.getAttribute('data-lang')==='ms'?'en':'ms';
+h.setAttribute('data-lang',l);h.lang=l;localStorage.setItem('lang',l);}
+</script>
+</head>
+<body>
+<header><div class="bar">
+<a class="brand" href="index.html"><img src="assets/logo.png" alt="AeroDeck logo"><span>AeroDeck Remote</span></a>
+<nav>
+<a href="index.html" class="on"><div data-l="ms">Utama</div><div data-l="en">Home</div></a>
+<a href="help.html"><div data-l="ms">Bantuan</div><div data-l="en">Help</div></a>
+<a href="faq.html"><div data-l="ms">FAQ</div><div data-l="en">FAQ</div></a>
+<a href="privacy.html"><div data-l="ms">Privasi</div><div data-l="en">Privacy</div></a>
+</nav>
+<button class="lang" onclick="toggleLang()" aria-label="Language"><span data-l="ms">English</span><span data-l="en">Bahasa Melayu</span></button>
+</div></header>
+<main>
+<h1><div data-l="ms">AeroDeck Remote</div><div data-l="en">AeroDeck Remote</div></h1>
+<div data-l="ms">
+<div class="hero"><img src="assets/logo.png" alt="AeroDeck"></div>
+<p class="lead" style="text-align:center">Remote telefon untuk mana-mana peranti Android TV dan Google TV melalui WiFi. Tiada iklan, tiada akaun, tiada pelayan.</p>
+<div class="grid">
+<a href="help.html"><div class="card"><h2>Bantuan / Cara guna</h2><p>Panduan langkah demi langkah untuk setiap ciri.</p></div></a>
+<a href="faq.html"><div class="card"><h2>Soalan lazim</h2><p>Jawapan kepada soalan lazim.</p></div></a>
+<a href="privacy.html"><div class="card"><h2>Polisi Privasi</h2><p>Apa yang disimpan, apa yang tidak, dan sebabnya.</p></div></a>
+</div></div><div data-l="en">
+<div class="hero"><img src="assets/logo.png" alt="AeroDeck"></div>
+<p class="lead" style="text-align:center">A phone remote for any Android TV and Google TV device over WiFi. No ads, no account, no server.</p>
+<div class="grid">
+<a href="help.html"><div class="card"><h2>Help / How to use</h2><p>Step-by-step guides for every feature.</p></div></a>
+<a href="faq.html"><div class="card"><h2>FAQ</h2><p>Answers to common questions.</p></div></a>
+<a href="privacy.html"><div class="card"><h2>Privacy Policy</h2><p>What is stored, what is not, and why.</p></div></a>
+</div></div>
+</main>
+<footer>
+<div data-l="ms">AeroDeck oleh WA.dev (wahyudin.dev). Android ialah tanda dagangan Google LLC. Laporkan masalah: <a href="https://github.com/wahyudinaziz/AeroDeck-Remote/issues">GitHub Issues</a>.</div>
+<div data-l="en">AeroDeck by WA.dev (wahyudin.dev). Android is a trademark of Google LLC. Report a problem: <a href="https://github.com/wahyudinaziz/AeroDeck-Remote/issues">GitHub Issues</a>.</div>
+</footer>
+</body>
+</html>

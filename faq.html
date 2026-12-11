@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AeroDeck Remote – Frequently asked questions</title>
+<meta name="description" content="AeroDeck Remote: Frequently asked questions">
+<link rel="icon" href="assets/logo.png">
+<style>
+:root{--bg:#0b0e1a;--sf:#141a2e;--sf2:#1c2440;--ac:#4d9bff;--tx:#e8ecf7;--mut:#9aa6c4;--am:#ffb020}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--ac)}
+header{position:sticky;top:0;z-index:5;background:rgba(11,14,26,.92);backdrop-filter:blur(8px);border-bottom:1px solid #222a47}
+.bar{max-width:860px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;color:var(--tx);text-decoration:none}
+.brand img{width:34px;height:34px}
+nav{display:flex;gap:4px;margin-left:auto;flex-wrap:wrap}
+nav a{padding:6px 12px;border-radius:10px;color:var(--mut);text-decoration:none;font-size:14px}
+nav a.on,nav a:hover{background:var(--sf2);color:var(--tx)}
+nav a div{display:inline}
+.lang{border:1px solid #2b3560;background:var(--sf);color:var(--tx);border-radius:10px;padding:6px 12px;cursor:pointer;font-size:14px}
+main{max-width:860px;margin:0 auto;padding:28px 16px 64px}
+h1{font-size:30px;margin:8px 0 6px}
+h2{font-size:20px;margin:0 0 8px}
+.lead{color:var(--mut);margin:0 0 24px}
+.card{background:var(--sf);border:1px solid #222a47;border-radius:16px;padding:18px 20px;margin:0 0 14px}
+.card ol,.card ul{margin:6px 0 0;padding-left:22px}
+.card li{margin:5px 0}
+.badge{display:inline-block;margin-left:8px;font-size:11px;font-weight:700;color:var(--am);border:1px solid rgba(255,176,32,.6);background:rgba(255,176,32,.12);padding:1px 8px;border-radius:8px;vertical-align:middle}
+details.card summary{cursor:pointer;font-weight:600;font-size:17px}
+details.card[open] summary{margin-bottom:8px}
+.hero{text-align:center;padding:24px 0 8px}
+.hero img{width:132px;height:132px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:20px}
+.grid a{display:block;text-decoration:none;color:var(--tx)}
+.grid .card{height:100%;margin:0}
+.grid .card p{color:var(--mut);margin:4px 0 0;font-size:14.5px}
+footer{max-width:860px;margin:0 auto;padding:20px 16px 40px;color:var(--mut);font-size:13.5px;border-top:1px solid #222a47}
+[data-l]{display:none}
+html[data-lang=ms] [data-l=ms],html[data-lang=en] [data-l=en]{display:block}
+html[data-lang=ms] nav [data-l=ms],html[data-lang=en] nav [data-l=en],
+html[data-lang=ms] .lang [data-l=ms],html[data-lang=en] .lang [data-l=en],
+html[data-lang=ms] h1 [data-l=ms],html[data-lang=en] h1 [data-l=en]{display:inline}
+</style>
+<script>
+(function(){var l=localStorage.getItem('lang');
+if(!l){l=(navigator.language||'ms').toLowerCase().indexOf('ms')===0?'ms':(navigator.language||'').toLowerCase().indexOf('en')===0?'en':'ms'}
+document.documentElement.setAttribute('data-lang',l);document.documentElement.lang=l;})();
+function toggleLang(){var h=document.documentElement,l=h.getAttribute('data-lang')==='ms'?'en':'ms';
+h.setAttribute('data-lang',l);h.lang=l;localStorage.setItem('lang',l);}
+</script>
+</head>
+<body>
+<header><div class="bar">
+<a class="brand" href="index.html"><img src="assets/logo.png" alt="AeroDeck logo"><span>AeroDeck Remote</span></a>
+<nav>
+<a href="index.html"><div data-l="ms">Utama</div><div data-l="en">Home</div></a>
+<a href="help.html"><div data-l="ms">Bantuan</div><div data-l="en">Help</div></a>
+<a href="faq.html" class="on"><div data-l="ms">FAQ</div><div data-l="en">FAQ</div></a>
+<a href="privacy.html"><div data-l="ms">Privasi</div><div data-l="en">Privacy</div></a>
+</nav>
+<button class="lang" onclick="toggleLang()" aria-label="Language"><span data-l="ms">English</span><span data-l="en">Bahasa Melayu</span></button>
+</div></header>
+<main>
+<h1><div data-l="ms">Soalan lazim (FAQ)</div><div data-l="en">Frequently asked questions</div></h1>
+<div data-l="ms"><details class="card"><summary>TV tidak kelihatan dalam senarai?</summary><p>Pastikan TV box dihidupkan dan telefon menggunakan WiFi yang sama. Jika masih tiada, gunakan "Masukkan IP secara manual". Alamat IP boleh dilihat pada TV di Settings &gt; Network &amp; Internet. Sesetengah penghala (router) menyekat komunikasi antara peranti; semak tetapan "AP isolation" atau "Client isolation" pada penghala.</p></details><details class="card"><summary>Mengapa kod PIN diperlukan?</summary><p>Hanya pada kali pertama. TV memaparkan kod 6 aksara untuk mengesahkan bahawa telefon ini dibenarkan mengawalnya. Selepas itu aplikasi menyambung terus.</p></details><details class="card"><summary>Mengapa saya diminta memasukkan PIN berulang kali?</summary><p>Ini biasanya berlaku selepas TV ditetapkan semula (reset). Pergi ke Tetapan &gt; Pair semula TV dan ulangi proses pairing.</p></details><details class="card"><summary>Bagaimana cara menambah aplikasi tertentu seperti Unifi TV atau Netflix?</summary><p>Buka aplikasi itu pada TV menggunakan remote, kemudian pergi ke Tetapan &gt; Manage applications. Tekan Tambah pada kad "App yang dibuka di TV sekarang".</p></details><details class="card"><summary>Papan kekunci tidak menaip?</summary><p>Pilih kotak carian pada TV terlebih dahulu sehingga papan kekunci TV dipaparkan, kemudian taip pada telefon.</p></details><details class="card"><summary>Peranti apakah yang disokong?</summary><p>Mana-mana peranti Android TV atau Google TV yang menjalankan perkhidmatan "Android TV Remote Service", termasuk Chromecast dengan Google TV, Nvidia Shield, Xiaomi Mi Box, set-top box ISP dan televisyen pintar daripada jenama seperti Sony, TCL, Hisense dan Philips. Senarai terperinci terdapat di Tetapan &gt; Peranti disokong.</p></details><details class="card"><summary>Adakah AeroDeck memerlukan sambungan internet atau akaun?</summary><p>Tidak. Semua perintah dihantar terus dari telefon ke TV melalui rangkaian WiFi setempat. Tiada akaun, tiada pelayan dan tiada iklan. Internet hanya diperlukan oleh Google Play untuk pembelian Premium.</p></details><details class="card"><summary>Apakah yang percuma dan apakah yang memerlukan Premium?</summary><p>Semua kawalan asas adalah percuma. Premium ialah pembelian sekali sahaja untuk ciri tambahan seperti Hantar ke TV, Mod tanpa had, channel tanpa had, arahan suara, widget dan notifikasi, sleep timer, jadual tutup TV, jeda bila ada panggilan, tema warna, hantar clipboard serta backup dan restore.</p></details><details class="card"><summary>Bagaimana memulihkan pembelian Premium pada telefon baharu?</summary><p>Log masuk dengan akaun Google yang sama, buka skrin AeroDeck Premium dan tekan "Pulihkan pembelian".</p></details><details class="card"><summary>Widget, notifikasi atau pemasa tidak berfungsi apabila skrin dikunci?</summary><p>Sesetengah jenama telefon menghentikan aplikasi latar belakang secara agresif. Kecualikan AeroDeck daripada penjimat bateri dalam tetapan telefon. Untuk pemasa tepat, benarkan "Penggera &amp; peringatan" apabila diminta.</p></details><details class="card"><summary>Mengapa butang Mute tidak berwarna jingga walaupun TV senyap?</summary><p>Penunjuk ini mengikut keadaan terakhir yang dilaporkan oleh TV. Jika anda menukar bunyi menggunakan remote fizikal ketika aplikasi tidak bersambung, penunjuk dikemas kini selepas aplikasi bersambung semula.</p></details><details class="card"><summary>Adakah Remote Wear OS tersedia?</summary><p>Belum. Ciri ini dirancang dan akan diumumkan apabila siap.</p></details><details class="card"><summary>Bagaimana melaporkan masalah atau memberi cadangan?</summary><p>Sila buka isu pada halaman GitHub projek: <a href="https://github.com/wahyudinaziz/AeroDeck-Remote/issues">https://github.com/wahyudinaziz/AeroDeck-Remote/issues</a></p></details></div><div data-l="en"><details class="card"><summary>The TV is not listed?</summary><p>Make sure the TV box is on and the phone is on the same WiFi. If it is still missing, use "Enter IP manually". The IP address is shown on the TV under Settings &gt; Network &amp; Internet. Some routers block communication between devices; check the "AP isolation" or "Client isolation" setting on the router.</p></details><details class="card"><summary>Why is a PIN needed?</summary><p>Only on the first connection. The TV shows a 6-character code to confirm that this phone is allowed to control it. After that the app connects directly.</p></details><details class="card"><summary>Why am I asked for the PIN repeatedly?</summary><p>This usually happens after the TV has been reset. Go to Settings &gt; Re-pair TV and repeat the pairing.</p></details><details class="card"><summary>How do I add a specific app such as Unifi TV or Netflix?</summary><p>Open the app on the TV using the remote, then go to Settings &gt; Manage applications. Tap Add on the "App open on TV now" card.</p></details><details class="card"><summary>The keyboard does not type?</summary><p>Select the search box on the TV first until the TV keyboard appears, then type on the phone.</p></details><details class="card"><summary>Which devices are supported?</summary><p>Any Android TV or Google TV device running the "Android TV Remote Service", including Chromecast with Google TV, Nvidia Shield, Xiaomi Mi Box, ISP set-top boxes and smart TVs from brands such as Sony, TCL, Hisense and Philips. A detailed list is under Settings &gt; Supported devices.</p></details><details class="card"><summary>Does AeroDeck need an internet connection or an account?</summary><p>No. All commands go directly from the phone to the TV over the local WiFi network. There is no account, no server and no ads. Internet is needed only by Google Play for the Premium purchase.</p></details><details class="card"><summary>What is free and what needs Premium?</summary><p>All basic controls are free. Premium is a one-time purchase for extra features such as Send to TV, unlimited Mods, unlimited channels, voice commands, widgets and notification, sleep timer, TV shutdown schedule, pause on calls, colour themes, send clipboard, and backup and restore.</p></details><details class="card"><summary>How do I restore Premium on a new phone?</summary><p>Sign in with the same Google account, open the AeroDeck Premium screen and tap "Restore purchase".</p></details><details class="card"><summary>Widgets, the notification or timers do not work when the screen is locked?</summary><p>Some phone brands aggressively stop background apps. Exclude AeroDeck from battery saving in the phone settings. For accurate timers, allow "Alarms &amp; reminders" when asked.</p></details><details class="card"><summary>Why is the Mute button not amber even though the TV is silent?</summary><p>The indicator follows the last state reported by the TV. If you change the sound with a physical remote while the app is not connected, the indicator updates after the app reconnects.</p></details><details class="card"><summary>Is the Wear OS remote available?</summary><p>Not yet. It is planned and will be announced when ready.</p></details><details class="card"><summary>How do I report a problem or suggest something?</summary><p>Please open an issue on the project GitHub page: <a href="https://github.com/wahyudinaziz/AeroDeck-Remote/issues">https://github.com/wahyudinaziz/AeroDeck-Remote/issues</a></p></details></div>
+</main>
+<footer>
+<div data-l="ms">AeroDeck oleh WA.dev (wahyudin.dev). Android ialah tanda dagangan Google LLC. Laporkan masalah: <a href="https://github.com/wahyudinaziz/AeroDeck-Remote/issues">GitHub Issues</a>.</div>
+<div data-l="en">AeroDeck by WA.dev (wahyudin.dev). Android is a trademark of Google LLC. Report a problem: <a href="https://github.com/wahyudinaziz/AeroDeck-Remote/issues">GitHub Issues</a>.</div>
+</footer>
+</body>
+</html>
