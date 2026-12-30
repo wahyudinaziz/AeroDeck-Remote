@@ -42,6 +42,11 @@ html[data-lang=ms] [data-l=ms],html[data-lang=en] [data-l=en]{display:block}
 html[data-lang=ms] nav [data-l=ms],html[data-lang=en] nav [data-l=en],
 html[data-lang=ms] .lang [data-l=ms],html[data-lang=en] .lang [data-l=en],
 html[data-lang=ms] h1 [data-l=ms],html[data-lang=en] h1 [data-l=en]{display:inline}
+@media (max-width:640px){
+.brand{margin-right:auto}
+.lang{order:2}
+nav{order:3;width:100%;margin-left:0;justify-content:space-between}
+}
 </style>
 <script>
 (function(){var l=localStorage.getItem('lang');
@@ -60,7 +65,7 @@ h.setAttribute('data-lang',l);h.lang=l;localStorage.setItem('lang',l);}
 <a href="faq.html"><div data-l="ms">FAQ</div><div data-l="en">FAQ</div></a>
 <a href="privacy.html"><div data-l="ms">Privasi</div><div data-l="en">Privacy</div></a>
 </nav>
-<button class="lang" onclick="toggleLang()" aria-label="Language"><span data-l="ms">English</span><span data-l="en">Bahasa Melayu</span></button>
+<button class="lang" onclick="toggleLang()" aria-label="Language"><span data-l="ms">EN</span><span data-l="en">BM</span></button>
 </div></header>
 <main>
 <h1><div data-l="ms">AeroDeck Remote</div><div data-l="en">AeroDeck Remote</div></h1>
